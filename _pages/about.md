@@ -28,12 +28,12 @@ from the [University of G&ouml;ttingen](https://www.uni-goettingen.de/en/1.html)
 
 Publications
 ======
-**Curvature-Scaled Sharpness-Aware Minimization: Convergence Beyond Smoothness**\
+**[Curvature-Scaled Sharpness-Aware Minimization: Convergence Beyond Smoothness](https://arxiv.org/abs/2610.29192)**\
 Under Submission\
 ***Dimitris Oikonomou***, *Nicolas Loizou*
 
 **[Taking the Road Less Scheduled with Adaptive Polyak Steps](https://arxiv.org/abs/2511.07767)**\
-In the 40th Annual Conference on Neural Information Processing Systems (**NeurIPS 2026**)\
+In the 40th Annual Conference on Neural Information Processing Systems (**NeurIPS 2026**), [Code](https://github.com/buchholzmd/GPT-opt)\
 ***Dimitris Oikonomou***, *Matthew Buchholz*, *Yuen-Man Pun*, *Robert M. Gower*, *Nicolas Loizou*
 
 **[Adaptive Sharpness-Aware Minimization with a Polyak-type Step size: A Theory-Grounded Scheduler](https://arxiv.org/abs/2606.01827)**\
