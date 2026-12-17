@@ -11,7 +11,7 @@ redirect_from:
 Hello! I'm Dimitris (feel free to call me Dimitri), a final-year PhD student in 
 [Computer Science](https://www.cs.jhu.edu/) at Johns Hopkins University ([JHU](https://www.jhu.edu/)), 
 advised by Prof. [Nicolas Loizou](https://nicolasloizou.github.io/). I expect to graduate in 
-Spring 2027 and I am **on the job market** for research scientist positions starting in 2027.
+Summer 2027 and I am **on the job market** for research scientist positions starting in 2027.
 
 I'm broadly interested in large-scale optimization and machine learning. My current 
 research focuses on adaptive step-size methods and sharpness-aware minimization, with 
@@ -29,7 +29,7 @@ from the [University of G&ouml;ttingen](https://www.uni-goettingen.de/en/1.html)
 Publications
 ======
 **[Curvature-Scaled Sharpness-Aware Minimization: Convergence Beyond Smoothness](https://arxiv.org/abs/2610.29192)**\
-Under Submission\
+In the 15th International Conference on Learning Representations (**ICLR 2027**)\
 ***Dimitris Oikonomou***, *Nicolas Loizou*
 
 **[Taking the Road Less Scheduled with Adaptive Polyak Steps](https://arxiv.org/abs/2511.07767)**\
@@ -70,7 +70,8 @@ Honors &amp; Awards
 
 Talks &amp; Presentations 
 ======
-* Poster, **NeurIPS 2026**, Atlanta, USA, December 2026 *(upcoming)*
+* Poster, **ICLR 2027**, San Francisco, USA, April 2027 *(upcoming)*
+* Poster, **NeurIPS 2026**, Atlanta, USA, December 2026
 * 2&times; Poster, **ICML 2026**, Seoul, South Korea, July 2026
 * Invited Talk, **SIAM Conference on Optimization (OP26)**, Edinburgh, UK, June 2026: *Bridging Momentum and Polyak Steps: Recent Theoretical and Practical Advances*
 * Invited Talk, **ELLIIT Focus Period on Optimization for Learning**, Lund University, Sweden, May 2026
@@ -86,4 +87,4 @@ Teaching &amp; Professional Service
 
 
 <br>
-<h6>Last Update: October 7, 2026</h6>
+<h6>Last Update: December 17, 2026</h6>
